@@ -56,3 +56,47 @@ Repository Layer
        |
        v
 MySQL Database
+
+
+
+
+ecommerce-backend
+│
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com.ecommerce
+│   │   │       ├── controller
+│   │   │       │   ├── ProductController.java
+│   │   │       │   ├── CategoryController.java
+│   │   │       │   ├── UserController.java
+│   │   │       │   └── OrderController.java
+│   │   │       │
+│   │   │       ├── entity
+│   │   │       │   ├── Product.java
+│   │   │       │   ├── Category.java
+│   │   │       │   ├── User.java
+│   │   │       │   └── Order.java
+│   │   │       │
+│   │   │       ├── repository
+│   │   │       │   ├── ProductRepository.java
+│   │   │       │   ├── CategoryRepository.java
+│   │   │       │   ├── UserRepository.java
+│   │   │       │   └── OrderRepository.java
+│   │   │       │
+│   │   │       ├── service
+│   │   │       │   ├── ProductService.java
+│   │   │       │   ├── CategoryService.java
+│   │   │       │   ├── UserService.java
+│   │   │       │   └── OrderService.java
+│   │   │       │
+│   │   │       └── EcommerceBackendApplication.java
+│   │   │
+│   │   └── resources
+│   │       └── application.properties
+│   │
+├── Dockerfile
+├── pom.xml
+├── mvnw
+├── mvnw.cmd
+└── README.md
